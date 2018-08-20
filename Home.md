@@ -8,6 +8,6 @@
 ### 测试链水龙头
 * http://test.faucet.cdc.tech/
 
-### CDC社区
+### 社区地址
 * Telegram社区  https://t.me/cdc_kr
 * Github  https://github.com/cdcchain
