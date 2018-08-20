@@ -6,3 +6,4 @@
 * 测试链 http://testnet.cdc.tech
 
 ### 测试链水龙头
+* http://test.faucet.cdc.tech/
