@@ -1,0 +1,1 @@
+https://github.com/cdcchain/cdc-doc/blob/master/CDC%E4%BA%A4%E6%98%93%E6%89%80%E5%AF%B9%E6%8E%A5.md
